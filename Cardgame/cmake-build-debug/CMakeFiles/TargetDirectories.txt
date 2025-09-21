@@ -1,0 +1,3 @@
+/mnt/c/Users/vbore/Downloads/Cardgame/cmake-build-debug/CMakeFiles/Cardgame.dir
+/mnt/c/Users/vbore/Downloads/Cardgame/cmake-build-debug/CMakeFiles/edit_cache.dir
+/mnt/c/Users/vbore/Downloads/Cardgame/cmake-build-debug/CMakeFiles/rebuild_cache.dir

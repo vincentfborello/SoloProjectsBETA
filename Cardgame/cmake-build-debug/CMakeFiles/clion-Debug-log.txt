@@ -1,0 +1,5 @@
+/usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/bin/ninja -DCMAKE_C_COMPILER=/bin/gcc -DCMAKE_CXX_COMPILER=/bin/g++ -G Ninja -S /mnt/c/Users/vbore/Downloads/Cardgame -B /mnt/c/Users/vbore/Downloads/Cardgame/cmake-build-debug
+-- Found SFML 2.6.1 in /lib/x86_64-linux-gnu/cmake/SFML
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /mnt/c/Users/vbore/Downloads/Cardgame/cmake-build-debug
